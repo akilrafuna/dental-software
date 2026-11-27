@@ -1,0 +1,3 @@
+# Local tooling and raw render frames stay off GitHub
+_render/
+serve.mjs
